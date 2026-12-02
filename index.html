@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090510">
+<meta name="description" content="ZIDKO PORTOFLIO — Minecraft portfolio">
+<title>ZIDKO.SITE.COM — ZIDKO PORTOFLIO</title>
+<style>
+:root{--purple:#9b4dff;--violet:#6e20d8;--bg:#08050f;--panel:#130c20;--text:#f5efff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+header{position:absolute;z-index:3;top:0;left:0;width:100%;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(#080510b8,transparent)}
+.brand{font-weight:900;letter-spacing:2px;color:#d7b6ff;text-decoration:none;font-size:18px}
+.corner{font-size:12px;letter-spacing:3px;color:#e9d8ff;border:1px solid #a65cff88;padding:10px 13px;border-radius:5px;background:#170b2a88}
+.hero{min-height:92vh;display:flex;align-items:center;padding:130px 8% 80px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 70% 45%,#53149b66,transparent 48%),linear-gradient(135deg,#080510,#160927 55%,#080510)}
+.hero:after{content:"";position:absolute;width:500px;height:500px;border:1px solid #a45aff66;border-radius:50%;right:-120px;top:16%;box-shadow:0 0 80px #8b35ff55,inset 0 0 80px #8b35ff22}
+.hero-content{position:relative;z-index:1;max-width:760px}
+.eyebrow{color:#c99cff;letter-spacing:5px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(48px,10vw,105px);line-height:.92;margin:20px 0;text-shadow:0 0 30px #a44dff66}
+h1 span{color:#a95aff}.subtitle{font-size:clamp(16px,2.3vw,21px);color:#c9b9dc;line-height:1.7;max-width:560px}
+.btn{display:inline-block;margin-top:24px;padding:14px 23px;background:linear-gradient(110deg,#7025ce,#b04dff);color:white;text-decoration:none;border-radius:6px;font-weight:bold;box-shadow:0 0 25px #9c40ff55}
+section{padding:78px 7%}.section-title{font-size:clamp(30px,5vw,48px);margin:0 0 12px}.section-title span{color:#b16aff}.muted{color:#ad9cbe;line-height:1.7}
+.about{background:#100a19}.about-card{margin-top:28px;padding:25px;border:1px solid #66339a66;border-radius:12px;background:linear-gradient(135deg,#1a1028,#100a18);max-width:760px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:32px}
+.photo{margin:0;overflow:hidden;border-radius:10px;background:#160d23;border:1px solid #6736a066;box-shadow:0 8px 30px #0008}
+.photo img{width:100%;height:310px;display:block;object-fit:cover;transition:transform .35s,filter .35s}
+.photo:hover img{transform:scale(1.045);filter:brightness(1.12)}
+.photo figcaption{padding:12px 14px;color:#d8c4f0;font-size:13px;letter-spacing:1px}
+footer{padding:28px 7%;border-top:1px solid #38234b;color:#907da6;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:13px}
+@media(max-width:600px){header{padding:16px 5%}.corner{font-size:9px;letter-spacing:1px;padding:8px}.hero{min-height:82vh;padding:120px 6% 65px}section{padding:60px 6%}.photo img{height:270px}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="#">ZIDKO.SITE.COM</a><div class="corner">ZIDKO PORTOFLIO</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-content">
+<div class="eyebrow">MINECRAFT • CREATOR PORTFOLIO</div>
+<h1>HELLO,<br><span>I'M ZIDKO</span></h1>
+<p class="subtitle">Добро пожаловать в моё Minecraft-портфолио. Здесь собраны мои образы, арты и любимые моменты в фиолетовой атмосфере.</p>
+<a class="btn" href="#gallery">СМОТРЕТЬ ГАЛЕРЕЮ ↓</a>
+</div></section>
+<section class="about"><div class="eyebrow">ABOUT ME</div><h2 class="section-title">ZIDKO <span>PORTOFLIO</span></h2>
+<div class="about-card"><p class="muted">Minecraft • Игровые образы • Арты</p><p class="muted">Это моя личная галерея. Все изображения ниже — мои выбранные работы и визуальные образы.</p></div>
+</section>
+<section id="gallery"><div class="eyebrow">MY COLLECTION</div><h2 class="section-title">МОЯ <span>ГАЛЕРЕЯ</span></h2><p class="muted">Изображения, добавленные в портфолио ZIDKO.</p>
+<div class="gallery">
+<figure class="photo"><img src="images/gallery-1.png" alt="Minecraft artwork 1" loading="lazy"><figcaption>ZIDKO • ARTWORK 01</figcaption></figure>
+<figure class="photo"><img src="images/gallery-2.png" alt="Minecraft artwork 2" loading="lazy"><figcaption>ZIDKO • ARTWORK 02</figcaption></figure>
+<figure class="photo"><img src="images/gallery-3.png" alt="Minecraft artwork 3" loading="lazy"><figcaption>ZIDKO • ARTWORK 03</figcaption></figure>
+<figure class="photo"><img src="images/gallery-4.png" alt="Minecraft artwork 4" loading="lazy"><figcaption>ZIDKO • ARTWORK 04</figcaption></figure>
+<figure class="photo"><img src="images/gallery-5.png" alt="Minecraft artwork 5" loading="lazy"><figcaption>ZIDKO • ARTWORK 05</figcaption></figure>
+<figure class="photo"><img src="images/gallery-6.jpg" alt="Minecraft artwork 6" loading="lazy"><figcaption>ZIDKO • ARTWORK 06</figcaption></figure>
+<figure class="photo"><img src="images/gallery-7.jpg" alt="Minecraft artwork 7" loading="lazy"><figcaption>ZIDKO • ARTWORK 07</figcaption></figure>
+<figure class="photo"><img src="images/gallery-8.png" alt="Minecraft artwork 8" loading="lazy"><figcaption>ZIDKO • ARTWORK 08</figcaption></figure>
+<figure class="photo"><img src="images/gallery-9.png" alt="Minecraft artwork 9" loading="lazy"><figcaption>ZIDKO • ARTWORK 09</figcaption></figure>
+</div></section>
+</main>
+<footer><span>© 2026 ZIDKO.SITE.COM</span><span>ZIDKO PORTOFLIO • MINECRAFT</span></footer>
+</body></html>
